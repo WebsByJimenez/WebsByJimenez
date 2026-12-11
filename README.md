@@ -38,7 +38,7 @@ Plantilla web para cafeterías, pensada para que cualquiera pueda usarla como ba
 - Logo e iconos en **SVG**
 - Código libre bajo licencia **MIT**; imágenes generadas con IA para demos y proyectos educativos
 
-🌐 [Ver demo](https://websbyjimenez.github.io/casa-tueste/) · 💻 [Ver código](https://websbyjimenez.github.io/Web-Cafeteria/)
+🌐 [Ver demo](https://websbyjimenez.github.io/web-cafeteria/) · 💻 [Ver código](https://github.com/WebsByJimenez/web-cafeteria)
 
 ---
 
