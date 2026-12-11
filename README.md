@@ -70,7 +70,6 @@ Plantilla web para cafeterías, pensada para que cualquiera pueda usarla como ba
 ## 📬 Contacto
 
 - 💼 GitHub: [@WebsByJimenez](https://github.com/WebsByJimenez)
-- ✉️ Email: *tu-correo@ejemplo.com*
 
 ¿Tienes un proyecto sin ánimo de lucro o una idea open source? ¡Escríbeme!
 
