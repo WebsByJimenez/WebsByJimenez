@@ -1,4 +1,4 @@
-# Hola, soy WebsByJiménez 👋
+# Hola, soy Diego Jiménez 👋
 
 Desarrollador web **frontend** autodidacta. Creo interfaces **responsive, accesibles y mantenibles** con HTML5, CSS3 y JavaScript (ES6+).
 
