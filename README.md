@@ -1,48 +1,32 @@
-# ¡Hola! 👋 Bienvenido a mi perfil
+# Hola, soy WebsByJiménez 👋
 
-## 💻 Sobre mí
-
-Soy desarrollador web **frontend**, de formación autodidacta, con foco en **interfaces responsive, accesibles y mantenibles** con **HTML5, CSS3 y JavaScript (ES6+)**. Construyo mis proyectos desde cero, sin frameworks, para entender bien cómo funciona cada pieza.
-
-Publico mis proyectos bajo la marca personal **WebsByJiménez**, sin ánimo de lucro.
-
-- 🚀 Actualmente desarrollo proyectos propios, como **Ascuas Kitchen** y **Casa Tueste**, para aplicar y consolidar lo aprendido.
-- 🤝 Busco **colaboraciones sin ánimo de lucro**, proyectos open source o de impacto social en los que aportar y seguir creciendo en equipo.
-- 🌱 Exploro nuevas herramientas y refino mi código en cada proyecto.
+Desarrollador web **frontend** autodidacta. Creo interfaces **responsive, accesibles y mantenibles** con HTML5, CSS3 y JavaScript (ES6+).
 
 ---
 
-## 📁 Proyectos
+## Sobre mí
 
-Dos webs de práctica para negocios de hostelería, hechas desde cero con HTML, CSS y JavaScript, sin frameworks, y publicadas con GitHub Pages.
+Construyo mis proyectos desde cero, sin frameworks, para dominar los fundamentos de la web y entender bien cómo funciona cada pieza. Es mi forma de aprender, y estoy abierto a seguir creciendo con otras herramientas y en equipo.
 
-### 🔥 Ascuas Kitchen · Hamburguesería
+Publico mi trabajo bajo la marca personal **WebsByJiménez**, sin ánimo de lucro.
 
-Web de una hamburguesería ficticia, adaptable a ordenador, tablet y móvil.
+**Ahora mismo:**
 
-- Sliders con **Swiper**
-- Carta interactiva por pestañas
-- Cuadro de reseñas
-- Diseño responsive
-
-🌐 [Ver demo](https://WebsByJimenez.github.io/ascuas-kitchen/) · 💻 [Ver código](https://github.com/WebsByJimenez/ascuas-kitchen)
-
-### ☕ Casa Tueste · Cafetería
-
-Plantilla web para cafeterías, pensada para que cualquiera pueda usarla como base.
-
-- Menú de navegación desplegable en móvil y barra fija en escritorio
-- Carrusel automático en la cabecera
-- Secciones de tueste propio, espacio y visita (horario y dirección de ejemplo)
-- Página de carta con desayunos y bebidas
-- Logo e iconos en **SVG**
-- Código libre bajo licencia **MIT**; imágenes generadas con IA para demos y proyectos educativos
-
-🌐 [Ver demo](https://websbyjimenez.github.io/Web-Cafeteria/) · 💻 [Ver código](https://github.com/WebsByJimenez/web-cafeteria)
+- Desarrollo proyectos propios para aplicar y consolidar lo aprendido.
+- Busco colaboraciones sin ánimo de lucro, proyectos open source o de impacto social en los que aportar y aprender.
+- Refino mi código y exploro nuevas herramientas en cada proyecto.
 
 ---
 
-## 🛠️ Tecnologías y herramientas
+## Qué hago
+
+Diseño y desarrollo webs de práctica para negocios locales, especialmente de hostelería, con un enfoque realista: estructura clara, diseño adaptable a móvil, tablet y escritorio, e interactividad hecha en JavaScript puro. Todas se publican con GitHub Pages y sus repositorios incluyen README, licencia y créditos de recursos.
+
+Puedes ver mis trabajos más recientes en los **repositorios fijados** de mi perfil.
+
+---
+
+## Tecnologías y herramientas
 
 | Categoría                | Tecnologías                                                |
 | :----------------------- | :--------------------------------------------------------- |
@@ -56,27 +40,20 @@ Plantilla web para cafeterías, pensada para que cualquiera pueda usarla como ba
 
 ---
 
-## 🎯 Qué demuestran mis proyectos
+## Qué demuestran mis proyectos
 
-- **Diseño responsive real:** maquetación adaptada a móvil, tablet y escritorio, con puntos de corte coordinados entre CSS y JavaScript
-- **Componentes interactivos sin frameworks:** menú desplegable que se cierra al navegar, carta por pestañas, carrusel automático y avisos tipo toast, todo en JavaScript puro
-- **SVG:** logos e iconos propios en línea, escalables y ligeros
-- **Rendimiento y tipografía:** imágenes en WebP y fuentes alojadas en el propio proyecto
-- **SEO y compartición:** metadatos Open Graph para que las webs se vean bien al compartirlas
-- **Repositorios listos para usar:** README con estructura de carpetas, licencia MIT, `.gitignore` y créditos de recursos
+- **Diseño responsive:** maquetación adaptada a distintos tamaños de pantalla, con puntos de corte coordinados entre CSS y JavaScript.
+- **Componentes interactivos sin frameworks:** menús desplegables, pestañas, carruseles y avisos tipo toast, todo en JavaScript puro.
+- **SVG:** logos e iconos propios, escalables y ligeros.
+- **Rendimiento y tipografía:** imágenes en WebP y fuentes alojadas en el propio proyecto.
+- **SEO y compartición:** metadatos Open Graph para que las webs se vean bien al compartirlas.
+- **Repositorios listos para usar:** estructura de carpetas documentada, licencia MIT, `.gitignore` y créditos de recursos.
 
 ---
 
-## 📬 Contacto
+## Contacto
 
-- 💼 GitHub: [@WebsByJimenez](https://github.com/WebsByJimenez)
+- GitHub: [@WebsByJimenez](https://github.com/WebsByJimenez)
+<!-- Añade aquí un email o LinkedIn para que puedan escribirte fácilmente -->
 
 ¿Tienes un proyecto sin ánimo de lucro o una idea open source? ¡Escríbeme!
-
----
-
-## 📊 Mis estadísticas en GitHub
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=WebsByJimenez&theme=tokyonight" alt="Estadísticas de contribuciones y racha en GitHub" />
-</p>
