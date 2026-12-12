@@ -54,6 +54,6 @@ Puedes ver mis trabajos más recientes en los **repositorios fijados** de mi per
 ## Contacto
 
 - GitHub: [@WebsByJimenez](https://github.com/WebsByJimenez)
-<!-- Añade aquí un email o LinkedIn para que puedan escribirte fácilmente -->
+- Email: [djtoro264@gmail.com](mailto:djtoro264@gmail.com)
 
 ¿Tienes un proyecto sin ánimo de lucro o una idea open source? ¡Escríbeme!
